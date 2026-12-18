@@ -12,6 +12,22 @@
 // ============================================================
 
 const EPISODES = [
+{
+  number: 6,
+  question: "How do you make a strong impression in a residency interview?",
+  mentor: "David M. Yousem, MD, MBA",
+  mentorRole: "Professor of Radiology, Johns Hopkins University School of Medicine",
+  date: "2026-12",
+  duration: "13:01",
+  video: "videos/episode 6.mp4",
+  poster: "posters/episode 6.jpg",
+  takeaways: [
+    "Practice with someone you don’t know well and be ready to explain why this particular program interests you.",
+    "If you say you value teamwork, tell a story about a time your team counted on you.",
+    "Know your five strongest qualities and look for natural ways to bring them up."
+  ],
+  action: "After your next mock interview, ask, “What stood out to you about me?” See how closely the answer matches the five strengths you had in mind."
+},
 
 {
 number: 5,
