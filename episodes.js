@@ -20,7 +20,7 @@ const EPISODES = [
   date: "2026-12",
   duration: "13:01",
   video: "videos/episode 6.mp4",
-  poster: "posters/episode 6.jpg",
+  poster: "posters/episode-6-cover-v2.jpg",
   takeaways: [
   "Practice repeatedly, including with someone you don’t know well. Practice explaining why this particular program interests you.",
   "Support any broad statement you make about yourself with a specific, compelling example.",
