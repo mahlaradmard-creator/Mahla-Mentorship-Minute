@@ -22,10 +22,10 @@ const EPISODES = [
   video: "videos/episode 6.mp4",
   poster: "posters/episode 6.jpg",
   takeaways: [
-    "Practice with someone you don’t know well and be ready to explain why this particular program interests you.",
-    "If you say you value teamwork, tell a story about a time your team counted on you.",
-    "Know your five strongest qualities and look for natural ways to bring them up."
-  ],
+  "Practice repeatedly, including with someone you don’t know well. Practice explaining why this particular program interests you.",
+  "Support any broad statement you make about yourself with a specific, compelling example.",
+  "Know your five strongest qualities and find ways to convey them naturally and convincingly at some point in the conversation."
+],
   action: "After your next mock interview, ask, “What stood out to you about me?” See how closely the answer matches the five strengths you had in mind."
 },
 
